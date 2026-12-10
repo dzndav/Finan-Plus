@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finan+ | Controle Financeiro</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body id = "pagina">
+
+    <div class="app">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">↗</span>
+                Finan<span class="verde">+</span>
+            </a>
+
+            <p class="menu-titulo">MENU PRINCIPAL</p>
+
+            <nav class="menu">
+                <a href="#inicio" class="menu-link ativo">
+                    <span>⌂</span> Visão geral
+                </a>
+
+                <a href="#transacoes" class="menu-link">
+                    <span>⇄</span> Transações
+                </a>
+
+                <a href="#metas" class="menu-link">
+                    <span>◎</span> Metas financeiras
+                </a>
+
+                <a href="#orcamento" class="menu-link">
+                    <span>▤</span> Orçamento
+                </a>
+
+                <a href="#relatorios" class="menu-link">
+                    <span>▥</span> Relatórios
+                </a>
+            </nav>
+
+            <p class="menu-titulo">PREFERÊNCIAS</p>
+
+            <nav class="menu">
+                <a href="#categorias" class="menu-link">
+                    <span>◈</span> Categorias
+                </a>
+
+                <a href="#configuracoes" class="menu-link">
+                    <span>⚙</span> Configurações
+                </a>
+            </nav>
+
+            <div class="sidebar-rodape">
+                <div class="avatar">D</div>
+
+                <div class="usuario">
+                    <strong>Daniel</strong>
+                    <small>Conta pessoal</small>
+                </div>
+
+                <a href="#sair" class="sair" id="btnSair" aria-label="Sair">↪</a>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="conteudo" id="inicio">
+
+            <header class="topbar">
+                <div>
+                    <h1 id = "saudacao"></h1>
+                    <p class="subtitulo">seja bem vindo a sua conta da finan-plus</p>
+                </div>
+
+                <div class="topbar-direita">
+                    <span class="status">● Conta pessoal</span>
+                    <div class="avatar avatar-grande">D</div>
+                </div>
+            </header>
+
+
+            <!-- RESUMO FINANCEIRO -->
+            <section class="resumo-grid">
+
+                <article class="card saldo-card">
+                    <div class="card-topo">
+                        <span>Saldo total</span>
+                        <span class="card-icone">R$</span>
+                    </div>
+
+                    <h2>R$ 8.540,00</h2>
+
+                    <p class="positivo">
+                        ↗ +12,5% <span>em relação ao mês passado</span>
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-topo">
+                        <span>Receitas</span>
+                        <span class="card-icone verde-bg">↙</span>
+                    </div>
+
+                    <h2>R$ 12.450,00</h2>
+
+                    <p class="positivo">+8,2%
+                        <span>este mês</span>
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card-topo">
+                        <span>Despesas</span>
+                        <span class="card-icone vermelho-bg">↗</span>
+                    </div>
+
+                    <h2>R$ 3.910,00</h2>
+
+                    <p class="negativo">-3,7%
+                        <span>este mês</span>
+                    </p>
+                </article>
+
+            </section>
+
+
+            <!-- GRÁFICOS -->
+            <section class="graficos-grid" id="relatorios">
+
+                <article class="card grafico-card">
+                    <div class="secao-topo">
+                        <div>
+                            <h3>Fluxo financeiro</h3>
+                            <p class="subtitulo">
+                                Acompanhamento mensal
+                            </p>
+                        </div>
+
+                        <span class="etiqueta">Últimos 7 meses</span>
+                    </div>
+
+                    <div class="grafico-linhas">
+                        <div class="eixo-y">
+                            <span>12 mil</span>
+                            <span>9 mil</span>
+                            <span>6 mil</span>
+                            <span>3 mil</span>
+                            <span>0</span>
+                        </div>
+
+                        <div class="grafico-area">
+                            <div class="linha-guia"></div>
+                            <div class="linha-guia"></div>
+                            <div class="linha-guia"></div>
+                            <div class="linha-guia"></div>
+
+                            <div class="barras">
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:45%"></div>
+                                    <div class="barra despesa" style="--altura:20%"></div>
+                                    <span>Mai</span>
+                                </div>
+
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:58%"></div>
+                                    <div class="barra despesa" style="--altura:25%"></div>
+                                    <span>Jun</span>
+                                </div>
+
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:50%"></div>
+                                    <div class="barra despesa" style="--altura:30%"></div>
+                                    <span>Jul</span>
+                                </div>
+
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:70%"></div>
+                                    <div class="barra despesa" style="--altura:32%"></div>
+                                    <span>Ago</span>
+                                </div>
+
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:65%"></div>
+                                    <div class="barra despesa" style="--altura:28%"></div>
+                                    <span>Set</span>
+                                </div>
+
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:85%"></div>
+                                    <div class="barra despesa" style="--altura:35%"></div>
+                                    <span>Out</span>
+                                </div>
+
+                                <div class="grupo-barra">
+                                    <div class="barra receita" style="--altura:95%"></div>
+                                    <div class="barra despesa" style="--altura:38%"></div>
+                                    <span>Nov</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="legenda">
+                        <span><i class="ponto verde-ponto"></i> Receitas</span>
+                        <span><i class="ponto vermelho-ponto"></i> Despesas</span>
+                    </div>
+                </article>
+
+
+                <article class="card categorias-card" id="categorias">
+                    <h3>Gastos por categoria</h3>
+                    <p class="subtitulo">Distribuição das despesas</p>
+
+                    <div class="grafico-circular">
+                        <div class="grafico-centro">
+                            <small>Total gasto</small>
+                            <strong>R$ 3.910</strong>
+                        </div>
+                    </div>
+
+                    <div class="lista-categorias">
+                        <div>
+                            <span><i class="ponto verde-ponto"></i> Moradia</span>
+                            <strong>40%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="ponto amarelo-ponto"></i> Alimentação</span>
+                            <strong>25%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="ponto azul-ponto"></i> Transporte</span>
+                            <strong>15%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="ponto roxo-ponto"></i> Lazer</span>
+                            <strong>10%</strong>
+                        </div>
+
+                        <div>
+                            <span><i class="ponto vermelho-ponto"></i> Outros</span>
+                            <strong>10%</strong>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+
+            <!-- TRANSAÇÕES -->
+            <section class="card transacoes-card" id="transacoes">
+
+                <div class="secao-topo">
+                    <div>
+                        <h3>Transações recentes</h3>
+                        <p class="subtitulo">
+                            Suas últimas movimentações
+                        </p>
+                    </div>
+
+                    <a href="#transacoes" class="link-ver">
+                        Ver todas →
+                    </a>
+                </div>
+
+                <div class="tabela-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Descrição</th>
+                                <th>Categoria</th>
+                                <th>Data</th>
+                                <th>Valor</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <span class="transacao-icone receita-icone">↙</span>
+                                    Salário
+                                </td>
+                                <td>Renda</td>
+                                <td>01/11/2026</td>
+                                <td class="valor-positivo">+ R$ 4.800,00</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <span class="transacao-icone despesa-icone">↗</span>
+                                    Supermercado
+                                </td>
+                                <td>Alimentação</td>
+                                <td>01/11/2026</td>
+                                <td class="valor-negativo">- R$ 320,00</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <span class="transacao-icone despesa-icone">⌂</span>
+                                    Aluguel
+                                </td>
+                                <td>Moradia</td>
+                                <td>30/10/2026</td>
+                                <td class="valor-negativo">- R$ 1.200,00</td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <span class="transacao-icone receita-icone">↙</span>
+                                    Trabalho extra
+                                </td>
+                                <td>Renda extra</td>
+                                <td>28/10/2026</td>
+                                <td class="valor-positivo">+ R$ 850,00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+
+            <!-- METAS -->
+            <section class="metas-grid" id="metas">
+
+                <article class="card meta-card">
+                    <div class="secao-topo">
+                        <div>
+                            <h3>Metas financeiras</h3>
+                            <p class="subtitulo">
+                                Continue avançando
+                            </p>
+                        </div>
+
+                        <span class="card-icone">◎</span>
+                    </div>
+
+                    <div class="meta-item">
+                        <div class="meta-info">
+                            <span>Comprar um computador</span>
+                            <strong>65%</strong>
+                        </div>
+
+                        <div class="progresso">
+                            <div class="progresso-preenchido" style="--progresso:65%"></div>
+                        </div>
+
+                        <p>R$ 3.250 guardados de R$ 5.000</p>
+                    </div>
+
+                    <div class="meta-item">
+                        <div class="meta-info">
+                            <span>Reserva de emergência</span>
+                            <strong>35%</strong>
+                        </div>
+
+                        <div class="progresso">
+                            <div class="progresso-preenchido" style="--progresso:35%"></div>
+                        </div>
+
+                        <p>R$ 1.750 guardados de R$ 5.000</p>
+                    </div>
+
+                    <a href="#metas" class="botao-secundario">
+                        + Nova meta
+                    </a>
+                </article>
+
+
+                <article class="card orcamento-card" id="orcamento">
+                    <h3>Orçamento mensal</h3>
+                    <p class="subtitulo">
+                        Acompanhe seu limite de gastos
+                    </p>
+
+                    <div class="orcamento-total">
+                        <div>
+                            <span>Gasto até agora</span>
+                            <h2>R$ 3.910,00</h2>
+                        </div>
+
+                        <span class="etiqueta">65% usado</span>
+                    </div>
+
+                    <div class="progresso">
+                        <div class="progresso-preenchido" style="--progresso:65%"></div>
+                    </div>
+
+                    <div class="orcamento-rodape">
+                        <span>Limite: R$ 6.000,00</span>
+                        <strong>Restam R$ 2.090,00</strong>
+                    </div>
+
+                    <div class="dica">
+                        <span>✦</span>
+                        Você ainda está dentro do orçamento planejado.
+                    </div>
+                </article>
+
+            </section>
+
+
+            <footer class="rodape">
+                <p>© 2026 Finan+ · Controle suas finanças com inteligência.</p>
+                <p>Seus dados merecem segurança.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="script2.js""></script>
+    <script type="module" src="proteçao.js"></script>
+</body>
+</html>

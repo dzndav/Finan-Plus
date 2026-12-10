@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finan+ | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script type="module" src="firebase.js"></script>
+
+<body>
+
+    <main class="container">
+
+        <section class="apresentacao">
+            <a href="#" class="logo">Finan<span>+</span></a>
+
+            <div class="mensagem">
+                <p class="destaque">SUA VIDA FINANCEIRA</p>
+                <h1>Controle suas finanças.<br>
+                    <span>Conquiste seus sonhos.</span>
+                </h1>
+                <p class="descricao">
+                    Organize seus gastos, acompanhe suas metas
+                    e tenha controle sobre seu dinheiro.
+                </p>
+            </div>
+
+            <div class="resumo">
+                <p>Seu dinheiro, suas escolhas.</p>
+                <div class="grafico">↗</div>
+                <p class="seguranca">🔒 Segurança em primeiro lugar</p>
+            </div>
+        </section>
+
+        <section class="login">
+            <div class="login-conteudo">
+
+                <div class="icone">↗</div>
+
+                <h2>Bem-vindo de volta!</h2>
+                <p class="subtitulo">Entre na sua conta para continuar.</p>
+
+                <form id="formLogin" novalidate>
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" placeholder="email" autocomplete="off" required>
+
+                    <label for="senha">Senha</label>
+
+                    <div class="campo-senha">
+                        <input type="password" id="senha" placeholder="Digite sua senha" autocomplete="new-password"
+                            required>
+                        <button type="button" id="mostrarSenha" aria-label="Mostrar senha">
+                            ◉
+                        </button>
+                    </div>
+
+                    <a href="#" class="esqueci">
+                        Esqueci minha senha
+                    </a>
+
+                    <button type="submit" class="btn-entrar" id="Entrar">
+                        Entrar <span>→</span>
+                    </button>
+
+                    <p id="mensagem" role="status" aria-live="polite"></p>
+                </form>
+
+                <p class="cadastro">
+                    Ainda não tem uma conta?
+                    <a href="cadastro.html">Cadastre-se</a>
+                </p>
+
+            </div>
+        </section>
+
+    </main>
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
