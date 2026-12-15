@@ -90,7 +90,7 @@ form.addEventListener("submit", async function (event) {
             senha.value
         );
 
-        window.location.href = "geral.html";
+        window.location.href = "/finan-plus/pages/geral.html";
 
     } catch (erro) {
 

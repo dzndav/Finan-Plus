@@ -10,7 +10,7 @@ import { app } from "./firebase.js";
 const auth = getAuth(app);
 
 const formulario = document.getElementById("cadastroForm");
-const nome = document.getElementById("nome");
+const nome = document.getElementById("nome").value;
 const email = document.getElementById("email");
 const senha = document.getElementById("senha");
 const confirmarSenha = document.getElementById("confirmarSenha");
@@ -94,6 +94,8 @@ formulario.addEventListener("submit", async function (event) {
     const emailUsuario = email.value.trim();
     const senhaUsuario = senha.value;
     const confirmacao = confirmarSenha.value;
+
+    localStorage.setItem("nomeUsuario", nome);
 
     let erro = false;
 

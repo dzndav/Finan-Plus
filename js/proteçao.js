@@ -8,7 +8,7 @@ document.body.classList.add("bloqueado");
 
 onAuthStateChanged(auth, (usuario) => {
     if (!usuario) {
-        window.location.replace("index.html");
+        window.location.replace("/finan-plus/index.html");
     } else {
         document.body.classList.remove("bloqueado");
     }

@@ -12,9 +12,13 @@ btnSair.addEventListener("click", async (event) => {
     try {
         await signOut(auth);
 
-        window.location.href = "../index.html";
+        window.location.href = "/finan-plus/index.html";
 
     } catch (erro) {
         console.error("Erro ao sair:", erro);
     }
 });
+
+const nome = localStorage.getItem("nomeUsuario");
+
+document.getElementById("saudacao").textContent = nome
