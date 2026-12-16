@@ -90,7 +90,7 @@ form.addEventListener("submit", async function (event) {
             senha.value
         );
 
-        window.location.href = "pages/geral.html";
+        window.location.href = "../pages/geral.html";
 
     } catch (erro) {
 
