@@ -12,7 +12,7 @@ btnSair.addEventListener("click", async (event) => {
     try {
         await signOut(auth);
 
-        window.location.href = "/finan-plus/index.html";
+        window.location.href = "../index.html";
 
     } catch (erro) {
         console.error("Erro ao sair:", erro);

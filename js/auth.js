@@ -247,8 +247,3 @@ confirmarSenha.addEventListener("input", function () {
         "As senhas não são iguais!"
     );
 });
-
-
-function cadastrado(){
-
-}
